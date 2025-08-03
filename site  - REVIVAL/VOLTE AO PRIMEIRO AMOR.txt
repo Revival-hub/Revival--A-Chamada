@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Voltar ao Primeiro Amor - Revival</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #fdfdfd;
+      color: #333;
+      line-height: 1.8;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 2rem;
+    }
+
+    a {
+      color: #2c3e50;
+      text-decoration: none;
+    }
+
+    h1 {
+      font-size: 2.2rem;
+      color: #2c3e50;
+      margin-bottom: 1rem;
+    }
+
+    article p {
+      margin-bottom: 1.2rem;
+    }
+
+    footer {
+      margin-top: 4rem;
+      font-size: 0.9rem;
+      color: #888;
+      border-top: 1px solid #ddd;
+      padding-top: 2rem;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+  <a href="index.html">&larr; Voltar para o início</a>
+
+  <article>
+    <h1>Voltar ao Primeiro Amor</h1>
+    <p>No livro de Apocalipse, Deus nos chama a lembrar de onde caimos e voltar ao PAI
+
